@@ -1,9 +1,17 @@
 import 'oop.dart';
-void main(){
- Book b1 = Book("ahmed", 20);
- Book b2 = Book.def();
- Book b3 = Book.def();
 
+void howToWork(Person e){
+  e.display();
+}
+
+void main(){
+ Employee e1 = Employee(salary: 1000);
+ Person dev1 = Person();
+ Engineer des1 = Engineer();
+
+  howToWork(e1);
+  howToWork(dev1);
+  howToWork(des1);
 }
 /*
 person
