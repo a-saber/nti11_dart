@@ -13,5 +13,13 @@ void main () {
 for(int i=0; i<l.length; i++) {
   print(l[i]);
 }
-
+print(l);
+print(l.where(
+  (int n){
+    if(n>10){
+      return false;
+    }
+    return true;
+  }
+));
 }
